@@ -7,6 +7,6 @@ let package = Package(
     products: [.library(name: "AppBoxLinkSDK", targets: ["AppBoxLinkSDK"])],
     targets: [.binaryTarget(
         name: "AppBoxLinkSDK",
-        url: "https://github.com/MobilePartnersCo/AppBoxLinkFramework/releases/download/0.0.1/AppBoxLinkSDK.xcframework.zip",
-        checksum: "cb982aa03cefba9164c25d194ca0c81c356cc39e99956d64c6aeed790a878f4c")]
+        url: "https://github.com/MobilePartnersCo/AppBoxLinkFramework/releases/download/1.0.0-rc1/AppBoxLinkSDK.xcframework.zip",
+        checksum: "8b4684d517d9b37a36a88882fdc5f5f362bf53b385a5859feddd94fe56eb8159")]
 )
